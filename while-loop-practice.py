@@ -28,3 +28,6 @@ while True:
         print("10000 so'm") 
     else:
         print("Chipta bepul")
+
+# 
+

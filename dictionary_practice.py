@@ -42,3 +42,4 @@ else:
 #     print(f"{country}ning poytaxti {capital}.")
 # else:
 #     print(f"Kechirasiz, {country} haqida ma'lumot topilmadi.")
+
